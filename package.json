@@ -1,0 +1,27 @@
+{
+  "name": "learntypescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qslia/learnTypescript.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/qslia/learnTypescript/issues"
+  },
+  "homepage": "https://github.com/qslia/learnTypescript#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node26": "^26.0.2",
+    "@types/express": "^5.0.6",
+    "typescript": "^7.0.2"
+  }
+}
